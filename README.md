@@ -1,15 +1,11 @@
-# Perfect Home · 完美之家
-
-Perfect Home v1.14.1 简体中文补丁及发布页面。原版游戏需另行取得；此仓库仅包含补丁、中文运行入口、安装程序和页面使用的非露骨场景素材。
+# Perfect Home / Perfect Girlfriend · 简体中文补丁
 
 发布页：https://yuanxinghh.github.io/perfect-home-zh/
 
-原作者：https://hypnocatto.itch.io/perfect-home
+本页提供 Perfect Home v1.14.1 和 Perfect Girlfriend v0.4 的独立中文补丁安装程序，原版游戏需另行取得。安装后运行各自目录中的「启动中文版.exe」。安装器支持同名文件备份、卸载恢复与版本校验，不覆盖原版地图、事件和存档。
 
-安装：运行 downloads 中的补丁安装程序，选择含 RPG_RT.ldb 的原版游戏文件夹。安装后运行「启动中文版.exe」。安装程序支持同名文件备份和卸载恢复。
+已校验翻译目录、控制符、选项数量及分页，并测试安装和卸载恢复；未完成全剧情实机通关或全文人工精修。
 
-EasyRPG Player 0.8.1.1 按 GPL-3.0-or-later 分发，许可证包含在补丁中，对应源代码包位于 downloads。原作文字、美术、音乐和游戏版权属于原作者及各权利人。
-
-已核对翻译目录、消息控制符及选项数量。全分支实机通关尚未验证。
+原作文字、美术、音乐及游戏版权属于其原作者和素材权利人。EasyRPG Player 0.8.1.1 按 GPL-3.0-or-later 分发，许可证包含在补丁中，对应源代码位于 downloads。
 
 反馈：drchenjunpeng@hotmail.com

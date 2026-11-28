@@ -35,5 +35,15 @@
     "credit": "Original game asset; see original game credits",
     "page": "https://hypnocatto.itch.io/perfect-home",
     "conversion": "Original PNG"
+  },
+  "girlfriend-title.png": {
+    "source": "User supplied Perfect Girlfriend [v.0.4].zip / Title/Title1.xyz",
+    "credit": "Citrine / HypnoCatto and original game credited artists",
+    "conversion": "XYZ to PNG, original pixel data preserved"
+  },
+  "felicity-baking.png": {
+    "source": "User supplied Perfect Girlfriend [v.0.4].zip / Picture/Felicity Baking.xyz",
+    "credit": "Citrine / HypnoCatto and original game credited artists",
+    "conversion": "XYZ to PNG, original pixel data preserved"
   }
 }
