@@ -1,0 +1,26 @@
+/* Original character illustrations, warm rose palette. */
+:root{--ink:#fff1f6;--muted:#edccdf;--rose:#ffafd6;--gold:#ffe0ac}
+body{background:#49273e}
+.topbar{background:#48263dee;border-bottom-color:#f2acc849}
+.hero{background:radial-gradient(ellipse at 83% 35%,#d9699c88,transparent 65%)}
+.hero-art{transform:rotate(1deg)}
+.art-frame{background:#f2accb;border-color:#ffe5ec;padding:10px;box-shadow:14px 16px 0 #a4517e55,0 28px 70px #35172a44}
+.hero-art figcaption{color:#f4d2e4;letter-spacing:1px}
+.hero-bottom{color:#e5b9d4}
+.inside{background:#673b55;border-top-color:#f6bfd83d}
+.character-scene{margin:0;overflow:hidden;background:#f3bed4;border:1px solid #ffe0ec;box-shadow:12px 14px 0 #3d1e3455;padding:12px}
+.character-scene img{display:block;width:100%;height:auto;image-rendering:pixelated}
+.scene-details{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+.character-scene figcaption{color:#552b46;font-size:14px;line-height:1.7;text-align:center;padding:14px 3px 4px}
+.download{background:#49273e}
+.download-box{background:#5b334d;border-color:#f5b1d16b}
+.support{background:linear-gradient(125deg,#8d4a70,#683d60)}
+.support>p{color:#f4d7e7}
+.support .support-note{color:#e8c2d8}
+footer{color:#dfb8ce}
+.button{background:#ffafd2;border-color:#ffd8e9;box-shadow:0 5px 0 #33192c66}
+.button:hover{background:#ffd0e3}
+.contact-button{background:#74445f;color:#fff1f6}
+dialog{background:#633950;border-color:#e5a9c9}
+dialog p{color:#f2cde2}
+@media(max-width:650px){.character-scene{padding:8px}.scene-details{gap:7px;margin-top:7px}.character-scene figcaption{font-size:13px}}

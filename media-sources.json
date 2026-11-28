@@ -1,5 +1,39 @@
 {
-  "title.png": {"source": "User supplied Perfect Home [v.1.14.1].zip / Title/Title1.png", "credit": "Original game title artwork; see original game credits", "page": "https://hypnocatto.itch.io/perfect-home"},
-  "forest.png": {"source": "User supplied Perfect Home [v.1.14.1].zip / Panorama/Forest Background.png", "credit": "Original game asset; see original game credits", "page": "https://hypnocatto.itch.io/perfect-home"},
-  "house.svg": {"source": "Release page house icon"}
+  "title.png": {
+    "source": "User supplied Perfect Home [v.1.14.1].zip / Title/Title1.png",
+    "credit": "Original game title artwork; see original game credits",
+    "page": "https://hypnocatto.itch.io/perfect-home"
+  },
+  "forest.png": {
+    "source": "User supplied Perfect Home [v.1.14.1].zip / Panorama/Forest Background.png",
+    "credit": "Original game asset; see original game credits",
+    "page": "https://hypnocatto.itch.io/perfect-home"
+  },
+  "house.svg": {
+    "source": "Release page house icon"
+  },
+  "felicity-pose.png": {
+    "source": "User supplied Perfect Home [v.1.14.1].zip / Picture/Felicity Pose.xyz",
+    "credit": "Original game asset; see original game credits",
+    "page": "https://hypnocatto.itch.io/perfect-home",
+    "conversion": "XYZ to PNG, original pixel data preserved"
+  },
+  "felicity-date.png": {
+    "source": "User supplied Perfect Home [v.1.14.1].zip / Picture/Date - Felicity - Smile.xyz",
+    "credit": "Original game asset; see original game credits",
+    "page": "https://hypnocatto.itch.io/perfect-home",
+    "conversion": "XYZ to PNG, original pixel data preserved"
+  },
+  "servant-uniform.png": {
+    "source": "User supplied Perfect Home [v.1.14.1].zip / Picture/Servant - Uniform - Happy 1.xyz",
+    "credit": "Original game asset; see original game credits",
+    "page": "https://hypnocatto.itch.io/perfect-home",
+    "conversion": "XYZ to PNG, original pixel data preserved"
+  },
+  "manor-party.png": {
+    "source": "User supplied Perfect Home [v.1.14.1].zip / Picture/Manor - Party.png",
+    "credit": "Original game asset; see original game credits",
+    "page": "https://hypnocatto.itch.io/perfect-home",
+    "conversion": "Original PNG"
+  }
 }
