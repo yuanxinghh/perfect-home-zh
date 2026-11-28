@@ -45,5 +45,10 @@
     "source": "User supplied Perfect Girlfriend [v.0.4].zip / Picture/Felicity Baking.xyz",
     "credit": "Citrine / HypnoCatto and original game credited artists",
     "conversion": "XYZ to PNG, original pixel data preserved"
+  },
+  "manor-dusk-v2.png": {
+    "source": "Adapted from user supplied Perfect Home v1.14.1 / Picture/Manor - Exterior.png with user supplied palette reference",
+    "credit": "Original manor design belongs to the original game credited artists; background adaptation for this fan page",
+    "modification": "Expanded wide scene, muted plum and dusty rose palette; original pixel style retained"
   }
 }
