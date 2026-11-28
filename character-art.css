@@ -53,3 +53,5 @@ body{background:#392b42}
 @media(min-width:1700px){.hero{padding-inline:8vw}.hero-bottom{left:8vw}}
 @media(max-width:900px){.hero-art{width:85%;margin-bottom:25px}.hero:before{background-position:62% center}.hero:after{background:linear-gradient(90deg,#33263feb,#3d2a45a6 52%,#4b324a22)}}
 @media(max-width:650px){.hero{min-height:900px}.hero:before{background-position:65% 55%;background-size:auto 100%}.hero:after{background:linear-gradient(180deg,#33263fe8,#3d2a4599 50%,#392b4226 75%,#392b42cc)}.hero-art{width:72%;max-width:300px;align-self:flex-end;margin-bottom:20px}.hero-art figcaption{font-size:12px}}
+
+.hero h1 span{white-space:nowrap}@media(min-width:651px) and (max-width:900px){.hero{grid-template-columns:1.2fr .8fr;gap:3vw}.hero h1{font-size:clamp(44px,6.1vw,56px)}}@media(max-width:650px){.hero h1{font-size:clamp(44px,8.6vw,60px)}}
